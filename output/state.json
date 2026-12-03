@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:11:32+08:00",
+  "generated_at": "2026-12-03T19:58:32+08:00",
   "events": {
     "ac37a250e473a8e5": {
       "id": "ac37a250e473a8e5",
@@ -71,6 +71,20 @@
       "scope": "taipei_only",
       "note": ""
     },
+    "2e1fca9a864e163f": {
+      "id": "2e1fca9a864e163f",
+      "sale_date": "2026-12-03",
+      "sale_time": "12:00",
+      "name": "｛倒數開始的重新快樂｝守夜人&鄒序",
+      "type": "其他藝文活動",
+      "performance_date": "2026-12-31",
+      "city": "台北市",
+      "venue": "女巫店",
+      "source_url": "https://ticketplus.com.tw/activity/e055020a38b38b1992290f2c04ab7ec3",
+      "discovery": "ticketplus_s3_event_json",
+      "scope": "taipei_only",
+      "note": ""
+    },
     "e23a1def5df343b8": {
       "id": "e23a1def5df343b8",
       "sale_date": "2026-12-03",
@@ -85,6 +99,20 @@
       "scope": "taipei_only",
       "note": ""
     },
+    "629ce7a1fcd7134a": {
+      "id": "629ce7a1fcd7134a",
+      "sale_date": "2026-12-05",
+      "sale_time": "11:00",
+      "name": "Hoshimachi Suisei Official Event《Pajama Party Vol.2》",
+      "type": "其他藝文活動",
+      "performance_date": "2027-03-07",
+      "city": "台北市",
+      "venue": "台北國際會議中心（TICC）",
+      "source_url": "https://ticketplus.com.tw/activity/2d5bc6c3712675272e29a28a9cf95091",
+      "discovery": "ticketplus_s3_event_json",
+      "scope": "taipei_only",
+      "note": ""
+    },
     "330b25e9b094beff": {
       "id": "330b25e9b094beff",
       "sale_date": "2026-12-10",
@@ -95,6 +123,20 @@
       "city": "台北市",
       "venue": "臺北大巨蛋",
       "source_url": "https://ticketplus.com.tw/activity/2ad3ca0f9fd5a63e0bff0889b12457ea",
+      "discovery": "ticketplus_s3_event_json",
+      "scope": "large_music_taiwan",
+      "note": ""
+    },
+    "177acb7bb1b48b9f": {
+      "id": "177acb7bb1b48b9f",
+      "sale_date": "2026-12-12",
+      "sale_time": "12:00",
+      "name": "2026 ONEUS WORLD TOUR [FULL MOON] IN TAIPEI",
+      "type": "大型演唱會",
+      "performance_date": "2027-02-27",
+      "city": "新北市",
+      "venue": "Zepp New Taipei",
+      "source_url": "https://ticketplus.com.tw/activity/3fa1cbf711a56bd5b53cc340262fea32",
       "discovery": "ticketplus_s3_event_json",
       "scope": "large_music_taiwan",
       "note": ""
@@ -139,20 +181,6 @@
       "source_url": "https://ticketplus.com.tw/activity/146cbb24e0128239e2c80db2c63fa417",
       "discovery": "ticketplus_s3_event_json",
       "scope": "large_music_taiwan",
-      "note": ""
-    },
-    "01cc6e30dfc74f39": {
-      "id": "01cc6e30dfc74f39",
-      "sale_date": "2027-01-16",
-      "sale_time": "13:00",
-      "name": "礒部花凜2027台北粉絲見面會",
-      "type": "Fan meeting",
-      "performance_date": "2026-11-22 ~ 2026-11-25",
-      "city": "台北市",
-      "venue": "",
-      "source_url": "https://hashien.kktix.cc/events/f177fd4b",
-      "discovery": "kktix_search_index",
-      "scope": "taipei_only",
       "note": ""
     },
     "7410c803ca5efa6b": {
@@ -229,31 +257,31 @@
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-02T15:11:32+08:00",
+      "last_success_at": "2026-12-03T19:58:32+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2026-12-02T15:11:32+08:00",
+      "last_success_at": "2026-12-03T19:58:32+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-02T15:11:32+08:00",
+      "last_success_at": "2026-12-03T19:58:32+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
-      "status": "ok",
+      "status": "failed",
       "last_success_at": "2026-12-02T15:11:32+08:00",
       "primary_method": "ticket website listing",
-      "fallback_used": false,
-      "error": ""
+      "fallback_used": true,
+      "error": "HTTP 403"
     },
     "tixCraft": {
       "status": "failed",
@@ -264,21 +292,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-02T15:11:32+08:00",
+      "last_success_at": "2026-12-03T19:58:32+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-02T15:11:32+08:00",
+      "last_success_at": "2026-12-03T19:58:32+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-02T15:11:32+08:00",
+      "last_success_at": "2026-12-03T19:58:32+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
