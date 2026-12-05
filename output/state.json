@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:17:15+08:00",
+  "generated_at": "2026-12-06T02:21:43+08:00",
   "events": {
     "ac37a250e473a8e5": {
       "id": "ac37a250e473a8e5",
@@ -56,6 +56,90 @@
       "discovery": "tixcraft_search_index",
       "scope": "taipei_only",
       "note": "直接抓取 401 時，以可索引公開資訊補足"
+    },
+    "629ce7a1fcd7134a": {
+      "id": "629ce7a1fcd7134a",
+      "sale_date": "2026-12-05",
+      "sale_time": "11:00",
+      "name": "Hoshimachi Suisei Official Event《Pajama Party Vol.2》",
+      "type": "其他藝文活動",
+      "performance_date": "2027-03-07",
+      "city": "台北市",
+      "venue": "台北國際會議中心（TICC）",
+      "source_url": "https://ticketplus.com.tw/activity/2d5bc6c3712675272e29a28a9cf95091",
+      "discovery": "ticketplus_s3_event_json",
+      "scope": "taipei_only",
+      "note": ""
+    },
+    "330b25e9b094beff": {
+      "id": "330b25e9b094beff",
+      "sale_date": "2026-12-10",
+      "sale_time": "11:00",
+      "name": "【凱基尊榮貴賓優先購票】凱基銀行 JOLIN 蔡依林 PLEASURE世界巡迴演唱會 TAIPEI 2027",
+      "type": "大型演唱會",
+      "performance_date": "2027-01-22 ~ 2027-01-31",
+      "city": "台北市",
+      "venue": "臺北大巨蛋",
+      "source_url": "https://ticketplus.com.tw/activity/2ad3ca0f9fd5a63e0bff0889b12457ea",
+      "discovery": "ticketplus_s3_event_json",
+      "scope": "large_music_taiwan",
+      "note": ""
+    },
+    "177acb7bb1b48b9f": {
+      "id": "177acb7bb1b48b9f",
+      "sale_date": "2026-12-12",
+      "sale_time": "12:00",
+      "name": "2026 ONEUS WORLD TOUR [FULL MOON] IN TAIPEI",
+      "type": "大型演唱會",
+      "performance_date": "2027-02-27",
+      "city": "新北市",
+      "venue": "Zepp New Taipei",
+      "source_url": "https://ticketplus.com.tw/activity/3fa1cbf711a56bd5b53cc340262fea32",
+      "discovery": "ticketplus_s3_event_json",
+      "scope": "large_music_taiwan",
+      "note": ""
+    },
+    "8158bcce542f1c71": {
+      "id": "8158bcce542f1c71",
+      "sale_date": "2026-12-14",
+      "sale_time": "12:00",
+      "name": "凱基銀行 JOLIN 蔡依林 PLEASURE世界巡迴演唱會 TAIPEI 2027",
+      "type": "大型演唱會",
+      "performance_date": "2027-01-22 ~ 2027-01-31",
+      "city": "台北市",
+      "venue": "臺北大巨蛋",
+      "source_url": "https://ticketplus.com.tw/activity/032981c587736fb2fd1b3701dc9909ff",
+      "discovery": "ticketplus_s3_event_json",
+      "scope": "large_music_taiwan",
+      "note": ""
+    },
+    "aae22198b89d6271": {
+      "id": "aae22198b89d6271",
+      "sale_date": "2026-12-23",
+      "sale_time": "12:00",
+      "name": "FINAL FANTASY XIV ORCHESTRA CONCERT 2027 -Eorzean Symphony- IN TAIPEI",
+      "type": "古典音樂",
+      "performance_date": "2027-04-20 ~ 2027-04-21",
+      "city": "台北市",
+      "venue": "國家兩廳院 國家音樂廳",
+      "source_url": "https://ticketplus.com.tw/activity/3d5d38b9c874254a8ff2e64f43a66be0",
+      "discovery": "ticketplus_s3_event_json",
+      "scope": "taipei_only",
+      "note": ""
+    },
+    "6e5153be03ac7af8": {
+      "id": "6e5153be03ac7af8",
+      "sale_date": "2026-12-27",
+      "sale_time": "18:30",
+      "name": "2026 VERA 四周年演唱會《NEXTERA》",
+      "type": "大型演唱會",
+      "performance_date": "2026-12-27",
+      "city": "台北市",
+      "venue": "Clapper Studio",
+      "source_url": "https://ticketplus.com.tw/activity/146cbb24e0128239e2c80db2c63fa417",
+      "discovery": "ticketplus_s3_event_json",
+      "scope": "large_music_taiwan",
+      "note": ""
     },
     "7410c803ca5efa6b": {
       "id": "7410c803ca5efa6b",
@@ -131,31 +215,31 @@
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-05T02:17:15+08:00",
+      "last_success_at": "2026-12-06T02:21:43+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2026-12-05T02:17:15+08:00",
+      "last_success_at": "2026-12-06T02:21:43+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-05T02:17:15+08:00",
+      "last_success_at": "2026-12-06T02:21:43+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
-      "status": "ok",
+      "status": "failed",
       "last_success_at": "2026-12-05T02:17:15+08:00",
       "primary_method": "ticket website listing",
-      "fallback_used": false,
-      "error": ""
+      "fallback_used": true,
+      "error": "HTTP 403"
     },
     "tixCraft": {
       "status": "failed",
@@ -166,21 +250,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-05T02:17:15+08:00",
+      "last_success_at": "2026-12-06T02:21:43+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-05T02:17:15+08:00",
+      "last_success_at": "2026-12-06T02:21:43+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-05T02:17:15+08:00",
+      "last_success_at": "2026-12-06T02:21:43+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
