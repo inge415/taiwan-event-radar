@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:09:03+08:00",
+  "generated_at": "2026-12-08T07:11:43+08:00",
   "events": {
     "ac37a250e473a8e5": {
       "id": "ac37a250e473a8e5",
@@ -56,20 +56,6 @@
       "discovery": "tixcraft_search_index",
       "scope": "taipei_only",
       "note": "直接抓取 401 時，以可索引公開資訊補足"
-    },
-    "7410c803ca5efa6b": {
-      "id": "7410c803ca5efa6b",
-      "sale_date": "2027-01-27",
-      "sale_time": "18:40",
-      "name": "REAL25 I FUTURE SOUND 未來之聲 阿沁創作25週年紀念演唱會",
-      "type": "大型演唱會",
-      "performance_date": "2026-12-01 ~ 2027-01-27",
-      "city": "台北市",
-      "venue": "",
-      "source_url": "https://centermusic.kktix.cc/events/7b2c9426",
-      "discovery": "kktix_search_index",
-      "scope": "large_music_taiwan",
-      "note": ""
     },
     "cdfb7ac22b2356a8": {
       "id": "cdfb7ac22b2356a8",
@@ -131,28 +117,28 @@
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-07T02:09:03+08:00",
+      "last_success_at": "2026-12-08T07:11:43+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2026-12-07T02:09:03+08:00",
+      "last_success_at": "2026-12-08T07:11:43+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-07T02:09:03+08:00",
+      "last_success_at": "2026-12-08T07:11:43+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
       "status": "ok",
-      "last_success_at": "2026-12-07T02:09:03+08:00",
+      "last_success_at": "2026-12-08T07:11:43+08:00",
       "primary_method": "ticket website listing",
       "fallback_used": false,
       "error": ""
@@ -166,21 +152,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-07T02:09:03+08:00",
+      "last_success_at": "2026-12-08T07:11:43+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-07T02:09:03+08:00",
+      "last_success_at": "2026-12-08T07:11:43+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-07T02:09:03+08:00",
+      "last_success_at": "2026-12-08T07:11:43+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
