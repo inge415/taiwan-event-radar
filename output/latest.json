@@ -1,35 +1,50 @@
 {
-  "generated_at": "2026-12-08T07:11:43+08:00",
+  "generated_at": "2026-12-09T05:31:49+08:00",
   "scan_success": true,
   "coverage_ok": true,
-  "new_events": [],
+  "new_events": [
+    {
+      "id": "c0ab1ae9cae4767b",
+      "sale_date": "2027-01-23",
+      "sale_time": "13:00",
+      "name": "2027 YOO YOUNG JAE FAN MEETING ‘永才出沒地域’ IN TAIPEI",
+      "type": "Fan meeting",
+      "performance_date": "2027-01-23 ~ 2026-12-11",
+      "city": "台北市",
+      "venue": "",
+      "source_url": "https://weekendplanent.kktix.cc/events/b1bcc5fc",
+      "discovery": "kktix_search_index",
+      "scope": "taipei_only",
+      "note": ""
+    }
+  ],
   "new_sale_info": [],
   "changed_events": [],
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-08T07:11:43+08:00",
+      "last_success_at": "2026-12-09T05:31:49+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2026-12-08T07:11:43+08:00",
+      "last_success_at": "2026-12-09T05:31:49+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-08T07:11:43+08:00",
+      "last_success_at": "2026-12-09T05:31:49+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
       "status": "ok",
-      "last_success_at": "2026-12-08T07:11:43+08:00",
+      "last_success_at": "2026-12-09T05:31:49+08:00",
       "primary_method": "ticket website listing",
       "fallback_used": false,
       "error": ""
@@ -43,21 +58,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-08T07:11:43+08:00",
+      "last_success_at": "2026-12-09T05:31:49+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-08T07:11:43+08:00",
+      "last_success_at": "2026-12-09T05:31:49+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-08T07:11:43+08:00",
+      "last_success_at": "2026-12-09T05:31:49+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
