@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:18:22+08:00",
+  "generated_at": "2026-12-11T10:50:21+08:00",
   "events": {
     "ac37a250e473a8e5": {
       "id": "ac37a250e473a8e5",
@@ -57,6 +57,20 @@
       "scope": "taipei_only",
       "note": "直接抓取 401 時，以可索引公開資訊補足"
     },
+    "129c92ccd5afebf4": {
+      "id": "129c92ccd5afebf4",
+      "sale_date": "2026-12-11",
+      "sale_time": "12:00",
+      "name": "【2026 NTX ASIA TOUR: FAN CONCERT IN TAIPEI】",
+      "type": "Fan meeting",
+      "performance_date": "2026-12-20",
+      "city": "台北市",
+      "venue": "",
+      "source_url": "https://lingchenpai.kktix.cc/events/21eb5bdd",
+      "discovery": "kktix_search_index",
+      "scope": "taipei_only",
+      "note": ""
+    },
     "210443148fc0f4d9": {
       "id": "210443148fc0f4d9",
       "sale_date": "2026-12-11",
@@ -71,18 +85,32 @@
       "scope": "large_music_taiwan",
       "note": ""
     },
-    "a17b3a377348c467": {
-      "id": "a17b3a377348c467",
-      "sale_date": "2026-12-30",
-      "sale_time": "18:30",
-      "name": "IRIS MONDO「LIFELINE」Asia Tour 台灣站",
-      "type": "大型演唱會",
-      "performance_date": "2026-12-30 ~ 2026-09-26",
+    "278c2db66d436fda": {
+      "id": "278c2db66d436fda",
+      "sale_date": "2026-12-14",
+      "sale_time": "",
+      "name": "Punkers Three 2027",
+      "type": "其他藝文活動",
+      "performance_date": "2026-12-14 ~ 2027-01-22",
       "city": "台北市",
       "venue": "",
-      "source_url": "https://ballinglikejay.kktix.cc/events/ed75e5c5",
+      "source_url": "https://pieceofcaketaiwan.kktix.cc/events/8fef82c3",
       "discovery": "kktix_search_index",
-      "scope": "large_music_taiwan",
+      "scope": "taipei_only",
+      "note": ""
+    },
+    "eb2039827186e0ae": {
+      "id": "eb2039827186e0ae",
+      "sale_date": "2026-12-19",
+      "sale_time": "11:50",
+      "name": "2026棕色塵埃2 3.5週年冬季快閃店",
+      "type": "其他藝文活動",
+      "performance_date": "2026-12-19 ~ 2026-12-20",
+      "city": "台北市",
+      "venue": "",
+      "source_url": "https://myacg.kktix.cc/events/603224b2",
+      "discovery": "kktix_search_index",
+      "scope": "taipei_only",
       "note": ""
     },
     "01cc6e30dfc74f39": {
@@ -141,6 +169,20 @@
       "scope": "taipei_only",
       "note": ""
     },
+    "e5ed1a1e6bd19d55": {
+      "id": "e5ed1a1e6bd19d55",
+      "sale_date": "2027-02-21",
+      "sale_time": "16:00",
+      "name": "2027 JUNG HAE IN FAN MEETING ‘Meet Me There’ IN TAIPEI",
+      "type": "Fan meeting",
+      "performance_date": "2026-12-19 ~ 2027-02-21",
+      "city": "台北市",
+      "venue": "",
+      "source_url": "https://daydreamerstudio.kktix.cc/events/127346c0",
+      "discovery": "kktix_search_index",
+      "scope": "taipei_only",
+      "note": ""
+    },
     "8a252af0c0f63e9d": {
       "id": "8a252af0c0f63e9d",
       "sale_date": "2027-03-27",
@@ -153,6 +195,20 @@
       "source_url": "https://kklivetw.kktix.cc/events/thehouseofww",
       "discovery": "kktix_search_index",
       "scope": "large_music_taiwan",
+      "note": ""
+    },
+    "2b36d470c9d7fabf": {
+      "id": "2b36d470c9d7fabf",
+      "sale_date": "2027-03-28",
+      "sale_time": "00:00",
+      "name": "Broken Social Scene Live in Taipei 2027",
+      "type": "其他藝文活動",
+      "performance_date": "2027-03-28 ~ 2026-12-11",
+      "city": "台北市",
+      "venue": "Legacy Taipei",
+      "source_url": "https://youngteam.kktix.cc/events/bss2027",
+      "discovery": "kktix_search_index",
+      "scope": "taipei_only",
       "note": ""
     },
     "552e1d07f23052c8": {
@@ -173,28 +229,28 @@
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-10T08:18:22+08:00",
+      "last_success_at": "2026-12-11T10:50:21+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2026-12-10T08:18:22+08:00",
+      "last_success_at": "2026-12-11T10:50:21+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-10T08:18:22+08:00",
+      "last_success_at": "2026-12-11T10:50:21+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
       "status": "ok",
-      "last_success_at": "2026-12-10T08:18:22+08:00",
+      "last_success_at": "2026-12-11T10:50:21+08:00",
       "primary_method": "ticket website listing",
       "fallback_used": false,
       "error": ""
@@ -208,21 +264,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-10T08:18:22+08:00",
+      "last_success_at": "2026-12-11T10:50:21+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-10T08:18:22+08:00",
+      "last_success_at": "2026-12-11T10:50:21+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-10T08:18:22+08:00",
+      "last_success_at": "2026-12-11T10:50:21+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
