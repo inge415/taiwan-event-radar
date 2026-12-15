@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:17:08+08:00",
+  "generated_at": "2026-12-15T14:57:55+08:00",
   "events": {
     "ac37a250e473a8e5": {
       "id": "ac37a250e473a8e5",
@@ -57,20 +57,6 @@
       "scope": "taipei_only",
       "note": "直接抓取 401 時，以可索引公開資訊補足"
     },
-    "278c2db66d436fda": {
-      "id": "278c2db66d436fda",
-      "sale_date": "2026-12-14",
-      "sale_time": "",
-      "name": "Punkers Three 2027",
-      "type": "其他藝文活動",
-      "performance_date": "2026-12-14 ~ 2027-01-22",
-      "city": "台北市",
-      "venue": "",
-      "source_url": "https://pieceofcaketaiwan.kktix.cc/events/8fef82c3",
-      "discovery": "kktix_search_index",
-      "scope": "taipei_only",
-      "note": ""
-    },
     "01cc6e30dfc74f39": {
       "id": "01cc6e30dfc74f39",
       "sale_date": "2027-01-16",
@@ -81,20 +67,6 @@
       "city": "台北市",
       "venue": "",
       "source_url": "https://hashien.kktix.cc/events/f177fd4b",
-      "discovery": "kktix_search_index",
-      "scope": "taipei_only",
-      "note": ""
-    },
-    "c0ab1ae9cae4767b": {
-      "id": "c0ab1ae9cae4767b",
-      "sale_date": "2027-01-23",
-      "sale_time": "13:00",
-      "name": "2027 YOO YOUNG JAE FAN MEETING ‘永才出沒地域’ IN TAIPEI",
-      "type": "Fan meeting",
-      "performance_date": "2027-01-23 ~ 2026-12-11",
-      "city": "台北市",
-      "venue": "",
-      "source_url": "https://weekendplanent.kktix.cc/events/b1bcc5fc",
       "discovery": "kktix_search_index",
       "scope": "taipei_only",
       "note": ""
@@ -139,6 +111,20 @@
       "source_url": "https://daydreamerstudio.kktix.cc/events/127346c0",
       "discovery": "kktix_search_index",
       "scope": "taipei_only",
+      "note": ""
+    },
+    "8eef4f402ea031bc": {
+      "id": "8eef4f402ea031bc",
+      "sale_date": "2027-03-20",
+      "sale_time": "12:00",
+      "name": "土屋安娜2027世界巡迴演唱會-台北站",
+      "type": "大型演唱會",
+      "performance_date": "2026-12-19 ~ 2027-03-20",
+      "city": "台北市",
+      "venue": "Legacy Taipei",
+      "source_url": "https://digitalidea.kktix.cc/events/ccf8600d",
+      "discovery": "kktix_search_index",
+      "scope": "large_music_taiwan",
       "note": ""
     },
     "8a252af0c0f63e9d": {
@@ -187,28 +173,28 @@
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-14T09:17:08+08:00",
+      "last_success_at": "2026-12-15T14:57:55+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2026-12-14T09:17:08+08:00",
+      "last_success_at": "2026-12-15T14:57:55+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-14T09:17:08+08:00",
+      "last_success_at": "2026-12-15T14:57:55+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
       "status": "ok",
-      "last_success_at": "2026-12-14T09:17:08+08:00",
+      "last_success_at": "2026-12-15T14:57:55+08:00",
       "primary_method": "ticket website listing",
       "fallback_used": false,
       "error": ""
@@ -222,21 +208,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-14T09:17:08+08:00",
+      "last_success_at": "2026-12-15T14:57:55+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-14T09:17:08+08:00",
+      "last_success_at": "2026-12-15T14:57:55+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-14T09:17:08+08:00",
+      "last_success_at": "2026-12-15T14:57:55+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
