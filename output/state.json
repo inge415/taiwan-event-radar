@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:57:55+08:00",
+  "generated_at": "2026-12-16T12:30:05+08:00",
   "events": {
     "ac37a250e473a8e5": {
       "id": "ac37a250e473a8e5",
@@ -57,16 +57,44 @@
       "scope": "taipei_only",
       "note": "直接抓取 401 時，以可索引公開資訊補足"
     },
-    "01cc6e30dfc74f39": {
-      "id": "01cc6e30dfc74f39",
-      "sale_date": "2027-01-16",
-      "sale_time": "13:00",
-      "name": "礒部花凜2027台北粉絲見面會",
-      "type": "Fan meeting",
-      "performance_date": "2026-11-22 ~ 2026-11-25",
+    "c77332f1c00900b7": {
+      "id": "c77332f1c00900b7",
+      "sale_date": "2026-12-16",
+      "sale_time": "11:00",
+      "name": "KOLOR WE ARE YOU TOUR 2027 in TAIPEI",
+      "type": "大型演唱會",
+      "performance_date": "2027-02-13",
       "city": "台北市",
       "venue": "",
-      "source_url": "https://hashien.kktix.cc/events/f177fd4b",
+      "source_url": "https://wandlive.kktix.cc/events/3fd2t03b",
+      "discovery": "kktix_search_index",
+      "scope": "large_music_taiwan",
+      "note": ""
+    },
+    "784bbfa185de6cf8": {
+      "id": "784bbfa185de6cf8",
+      "sale_date": "2026-12-16",
+      "sale_time": "12:00",
+      "name": "POPERA 2027",
+      "type": "其他藝文活動",
+      "performance_date": "2027-01-16",
+      "city": "台北市",
+      "venue": "",
+      "source_url": "https://xinzhuan.kktix.cc/events/3fcd68af",
+      "discovery": "kktix_search_index",
+      "scope": "taipei_only",
+      "note": ""
+    },
+    "fb30094ac5c9970c": {
+      "id": "fb30094ac5c9970c",
+      "sale_date": "2026-12-16",
+      "sale_time": "12:00",
+      "name": "【M.O.N.T PLAY-ON WINTER EDITION in TAIPEI】",
+      "type": "其他藝文活動",
+      "performance_date": "2026-12-27",
+      "city": "台北市",
+      "venue": "",
+      "source_url": "https://lingchenpai.kktix.cc/events/8cf2e4da",
       "discovery": "kktix_search_index",
       "scope": "taipei_only",
       "note": ""
@@ -141,20 +169,6 @@
       "scope": "large_music_taiwan",
       "note": ""
     },
-    "2b36d470c9d7fabf": {
-      "id": "2b36d470c9d7fabf",
-      "sale_date": "2027-03-28",
-      "sale_time": "18:00",
-      "name": "Broken Social Scene Live in Taipei 2027",
-      "type": "其他藝文活動",
-      "performance_date": "2027-03-28 ~ 2026-12-11",
-      "city": "台北市",
-      "venue": "Legacy Taipei",
-      "source_url": "https://youngteam.kktix.cc/events/bss2027",
-      "discovery": "kktix_search_index",
-      "scope": "taipei_only",
-      "note": ""
-    },
     "552e1d07f23052c8": {
       "id": "552e1d07f23052c8",
       "sale_date": "2027-04-06",
@@ -173,28 +187,28 @@
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-15T14:57:55+08:00",
+      "last_success_at": "2026-12-16T12:30:05+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2026-12-15T14:57:55+08:00",
+      "last_success_at": "2026-12-16T12:30:05+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-15T14:57:55+08:00",
+      "last_success_at": "2026-12-16T12:30:05+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
       "status": "ok",
-      "last_success_at": "2026-12-15T14:57:55+08:00",
+      "last_success_at": "2026-12-16T12:30:05+08:00",
       "primary_method": "ticket website listing",
       "fallback_used": false,
       "error": ""
@@ -208,21 +222,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-15T14:57:55+08:00",
+      "last_success_at": "2026-12-16T12:30:05+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-15T14:57:55+08:00",
+      "last_success_at": "2026-12-16T12:30:05+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-15T14:57:55+08:00",
+      "last_success_at": "2026-12-16T12:30:05+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
