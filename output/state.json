@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:36:08+08:00",
+  "generated_at": "2026-12-17T23:59:39+08:00",
   "events": {
     "ac37a250e473a8e5": {
       "id": "ac37a250e473a8e5",
@@ -57,118 +57,6 @@
       "scope": "taipei_only",
       "note": "直接抓取 401 時，以可索引公開資訊補足"
     },
-    "c77332f1c00900b7": {
-      "id": "c77332f1c00900b7",
-      "sale_date": "2026-12-16",
-      "sale_time": "11:00",
-      "name": "KOLOR WE ARE YOU TOUR 2027 in TAIPEI",
-      "type": "大型演唱會",
-      "performance_date": "2027-02-13",
-      "city": "台北市",
-      "venue": "",
-      "source_url": "https://wandlive.kktix.cc/events/3fd2t03b",
-      "discovery": "kktix_search_index",
-      "scope": "large_music_taiwan",
-      "note": ""
-    },
-    "784bbfa185de6cf8": {
-      "id": "784bbfa185de6cf8",
-      "sale_date": "2026-12-16",
-      "sale_time": "12:00",
-      "name": "POPERA 2027",
-      "type": "其他藝文活動",
-      "performance_date": "2027-01-16",
-      "city": "台北市",
-      "venue": "",
-      "source_url": "https://xinzhuan.kktix.cc/events/3fcd68af",
-      "discovery": "kktix_search_index",
-      "scope": "taipei_only",
-      "note": ""
-    },
-    "5cb8a19a49ea8b83": {
-      "id": "5cb8a19a49ea8b83",
-      "sale_date": "2026-12-16",
-      "sale_time": "12:00",
-      "name": "SADOG 年度專場－十五歲差不多叛逆期了吧",
-      "type": "其他藝文活動",
-      "performance_date": "2027-01-23",
-      "city": "台北市",
-      "venue": "女巫店",
-      "source_url": "https://ticketplus.com.tw/activity/e11c8c3bccb2684cc502403a274b3758",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "taipei_only",
-      "note": ""
-    },
-    "fb30094ac5c9970c": {
-      "id": "fb30094ac5c9970c",
-      "sale_date": "2026-12-16",
-      "sale_time": "12:00",
-      "name": "【M.O.N.T PLAY-ON WINTER EDITION in TAIPEI】",
-      "type": "其他藝文活動",
-      "performance_date": "2026-12-27",
-      "city": "台北市",
-      "venue": "",
-      "source_url": "https://lingchenpai.kktix.cc/events/8cf2e4da",
-      "discovery": "kktix_search_index",
-      "scope": "taipei_only",
-      "note": ""
-    },
-    "4fd68bfe475857ea": {
-      "id": "4fd68bfe475857ea",
-      "sale_date": "2026-12-17",
-      "sale_time": "12:00",
-      "name": "henÿ 《 兜 The Tinÿ Things 》",
-      "type": "其他藝文活動",
-      "performance_date": "2027-01-22",
-      "city": "台北市",
-      "venue": "女巫店",
-      "source_url": "https://ticketplus.com.tw/activity/bd51a8d8d164e7959050860935071715",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "taipei_only",
-      "note": ""
-    },
-    "c9d1c5a46a0ac9a6": {
-      "id": "c9d1c5a46a0ac9a6",
-      "sale_date": "2026-12-17",
-      "sale_time": "13:00",
-      "name": "Flawed Mangoes – Live in Taipei",
-      "type": "其他藝文活動",
-      "performance_date": "2027-03-14",
-      "city": "台北市",
-      "venue": "The Wall Live House",
-      "source_url": "https://ticketplus.com.tw/activity/fb6f65b3665dd72410783070cd77d20c",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "taipei_only",
-      "note": ""
-    },
-    "96da3431999ebe34": {
-      "id": "96da3431999ebe34",
-      "sale_date": "2026-12-18",
-      "sale_time": "12:00",
-      "name": "Dazzee《 A Little piece of … 》首場個人創作專場",
-      "type": "其他藝文活動",
-      "performance_date": "2027-01-21",
-      "city": "台北市",
-      "venue": "女巫店",
-      "source_url": "https://ticketplus.com.tw/activity/ce175b46039398b9b6f4aefba0fb73d8",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "taipei_only",
-      "note": ""
-    },
-    "aae22198b89d6271": {
-      "id": "aae22198b89d6271",
-      "sale_date": "2026-12-23",
-      "sale_time": "12:00",
-      "name": "FINAL FANTASY XIV ORCHESTRA CONCERT 2027 -Eorzean Symphony- IN TAIPEI",
-      "type": "古典音樂",
-      "performance_date": "2027-04-20 ~ 2027-04-21",
-      "city": "台北市",
-      "venue": "國家兩廳院 國家音樂廳",
-      "source_url": "https://ticketplus.com.tw/activity/3d5d38b9c874254a8ff2e64f43a66be0",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "taipei_only",
-      "note": ""
-    },
     "ed0f7f2bf47ac7ac": {
       "id": "ed0f7f2bf47ac7ac",
       "sale_date": "2026-12-23",
@@ -182,34 +70,6 @@
       "discovery": "mna_public_listing",
       "scope": "taipei_only",
       "note": "MNA public event overview discovery"
-    },
-    "6e5153be03ac7af8": {
-      "id": "6e5153be03ac7af8",
-      "sale_date": "2026-12-27",
-      "sale_time": "18:30",
-      "name": "2026 VERA 四周年演唱會《NEXTERA》",
-      "type": "大型演唱會",
-      "performance_date": "2026-12-27",
-      "city": "台北市",
-      "venue": "Clapper Studio",
-      "source_url": "https://ticketplus.com.tw/activity/146cbb24e0128239e2c80db2c63fa417",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "large_music_taiwan",
-      "note": ""
-    },
-    "b8e594ec15c477ff": {
-      "id": "b8e594ec15c477ff",
-      "sale_date": "2027-01-13",
-      "sale_time": "12:00",
-      "name": "魔物獵人ORCHESTRA CONCERT ～狩獵音樂祭～ IN TAIPEI",
-      "type": "大型音樂祭",
-      "performance_date": "2027-03-03",
-      "city": "台北市",
-      "venue": "國家兩廳院 國家音樂廳",
-      "source_url": "https://ticketplus.com.tw/activity/f578ea1817c05a7ec794350801fb4d6b",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "large_music_taiwan",
-      "note": ""
     },
     "7410c803ca5efa6b": {
       "id": "7410c803ca5efa6b",
@@ -239,17 +99,17 @@
       "scope": "taipei_only",
       "note": ""
     },
-    "9a0a96166e940492": {
-      "id": "9a0a96166e940492",
-      "sale_date": "2027-02-18",
-      "sale_time": "17:00",
-      "name": "馬思唯 MASIWEI – 樂透人生巡迴演唱會 Live in Taipei",
+    "a22e423c9b3028bc": {
+      "id": "a22e423c9b3028bc",
+      "sale_date": "2027-02-12",
+      "sale_time": "23:59",
+      "name": "YASUHARU TAKANASHI / FAR EAST GROOVE \"GATE TO THE NEW WORLD\" ~TOUR 2027~ IN TAIPEI",
       "type": "大型演唱會",
-      "performance_date": "2027-02-17",
+      "performance_date": "2027-02-13 ~ 2026-12-22",
       "city": "台北市",
-      "venue": "Legacy TERA",
-      "source_url": "https://ticketplus.com.tw/activity/2363589fe2ffa8ab89ece3fb0aefc3c9",
-      "discovery": "ticketplus_s3_event_json",
+      "venue": "",
+      "source_url": "https://baodaorecords.kktix.cc/events/7ba399bd",
+      "discovery": "kktix_search_index",
       "scope": "large_music_taiwan",
       "note": ""
     },
@@ -265,6 +125,20 @@
       "source_url": "https://daydreamerstudio.kktix.cc/events/127346c0",
       "discovery": "kktix_search_index",
       "scope": "taipei_only",
+      "note": ""
+    },
+    "3190c62be02de1fb": {
+      "id": "3190c62be02de1fb",
+      "sale_date": "2027-03-18",
+      "sale_time": "23:59",
+      "name": "HANABIE. ASIA TOUR 2027 – TAIPEI",
+      "type": "大型演唱會",
+      "performance_date": "2027-03-19",
+      "city": "台北市",
+      "venue": "",
+      "source_url": "https://chihan.kktix.cc/events/k8g4re5",
+      "discovery": "kktix_search_index",
+      "scope": "large_music_taiwan",
       "note": ""
     },
     "8eef4f402ea031bc": {
@@ -313,31 +187,31 @@
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-17T03:36:08+08:00",
+      "last_success_at": "2026-12-17T23:59:39+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2026-12-17T03:36:08+08:00",
+      "last_success_at": "2026-12-17T23:59:39+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-17T03:36:08+08:00",
+      "last_success_at": "2026-12-17T23:59:39+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
-      "status": "failed",
-      "last_success_at": "2026-12-16T12:30:05+08:00",
+      "status": "ok",
+      "last_success_at": "2026-12-17T23:59:39+08:00",
       "primary_method": "ticket website listing",
-      "fallback_used": true,
-      "error": "HTTP 403"
+      "fallback_used": false,
+      "error": ""
     },
     "tixCraft": {
       "status": "failed",
@@ -348,21 +222,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-17T03:36:08+08:00",
+      "last_success_at": "2026-12-17T23:59:39+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-17T03:36:08+08:00",
+      "last_success_at": "2026-12-17T23:59:39+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-17T03:36:08+08:00",
+      "last_success_at": "2026-12-17T23:59:39+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
