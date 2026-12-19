@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:55:22+08:00",
+  "generated_at": "2026-12-19T23:07:45+08:00",
   "events": {
     "ac37a250e473a8e5": {
       "id": "ac37a250e473a8e5",
@@ -57,46 +57,18 @@
       "scope": "taipei_only",
       "note": "直接抓取 401 時，以可索引公開資訊補足"
     },
-    "96da3431999ebe34": {
-      "id": "96da3431999ebe34",
-      "sale_date": "2026-12-18",
-      "sale_time": "12:00",
-      "name": "Dazzee《 A Little piece of … 》首場個人創作專場",
-      "type": "其他藝文活動",
-      "performance_date": "2027-01-21",
-      "city": "台北市",
-      "venue": "女巫店",
-      "source_url": "https://ticketplus.com.tw/activity/ce175b46039398b9b6f4aefba0fb73d8",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "taipei_only",
-      "note": ""
-    },
-    "9ec2db3ef6e3a511": {
-      "id": "9ec2db3ef6e3a511",
+    "3190c62be02de1fb": {
+      "id": "3190c62be02de1fb",
       "sale_date": "2026-12-19",
       "sale_time": "12:00",
-      "name": "IREAH 2027 FANMEETING IN TAIPEI",
-      "type": "展覽",
-      "performance_date": "2027-01-03",
+      "name": "HANABIE. ASIA TOUR 2027 – TAIPEI",
+      "type": "大型演唱會",
+      "performance_date": "2027-03-19",
       "city": "台北市",
-      "venue": "Corner House角落文創展演空間",
-      "source_url": "https://ticketplus.com.tw/activity/1c60dbd268c563dbd9ea28d9e7b76705",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "taipei_only",
-      "note": ""
-    },
-    "aae22198b89d6271": {
-      "id": "aae22198b89d6271",
-      "sale_date": "2026-12-23",
-      "sale_time": "12:00",
-      "name": "FINAL FANTASY XIV ORCHESTRA CONCERT 2027 -Eorzean Symphony- IN TAIPEI",
-      "type": "古典音樂",
-      "performance_date": "2027-04-20 ~ 2027-04-21",
-      "city": "台北市",
-      "venue": "國家兩廳院 國家音樂廳",
-      "source_url": "https://ticketplus.com.tw/activity/3d5d38b9c874254a8ff2e64f43a66be0",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "taipei_only",
+      "venue": "",
+      "source_url": "https://chihan.kktix.cc/events/k8g4re5",
+      "discovery": "kktix_search_index",
+      "scope": "large_music_taiwan",
       "note": ""
     },
     "ed0f7f2bf47ac7ac": {
@@ -113,47 +85,19 @@
       "scope": "taipei_only",
       "note": "MNA public event overview discovery"
     },
-    "6e5153be03ac7af8": {
-      "id": "6e5153be03ac7af8",
+    "211dc660a275425d": {
+      "id": "211dc660a275425d",
       "sale_date": "2026-12-27",
-      "sale_time": "18:30",
-      "name": "2026 VERA 四周年演唱會《NEXTERA》",
-      "type": "大型演唱會",
-      "performance_date": "2026-12-27",
-      "city": "台北市",
-      "venue": "Clapper Studio",
-      "source_url": "https://ticketplus.com.tw/activity/146cbb24e0128239e2c80db2c63fa417",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "large_music_taiwan",
-      "note": ""
-    },
-    "a4412a9921b23db1": {
-      "id": "a4412a9921b23db1",
-      "sale_date": "2027-01-13",
       "sale_time": "12:00",
-      "name": "milet ASIA TOUR 2027 in TAIPEI",
+      "name": "還有 28日 5566 台北演唱會 2026",
       "type": "大型演唱會",
-      "performance_date": "2027-04-10 ~ 2027-04-11",
+      "performance_date": "2027-02-20",
       "city": "台北市",
       "venue": "台北小巨蛋",
-      "source_url": "https://ticketplus.com.tw/activity/fd279d584720394a24bf21a7b0188faa",
-      "discovery": "ticketplus_s3_event_json",
+      "source_url": "https://www.tickettw.com/",
+      "discovery": "concert_aggregator_structured",
       "scope": "large_music_taiwan",
-      "note": ""
-    },
-    "b8e594ec15c477ff": {
-      "id": "b8e594ec15c477ff",
-      "sale_date": "2027-01-13",
-      "sale_time": "12:00",
-      "name": "魔物獵人ORCHESTRA CONCERT ～狩獵音樂祭～ IN TAIPEI",
-      "type": "大型音樂祭",
-      "performance_date": "2027-03-03",
-      "city": "台北市",
-      "venue": "國家兩廳院 國家音樂廳",
-      "source_url": "https://ticketplus.com.tw/activity/f578ea1817c05a7ec794350801fb4d6b",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "large_music_taiwan",
-      "note": ""
+      "note": "structured public concert aggregator"
     },
     "7410c803ca5efa6b": {
       "id": "7410c803ca5efa6b",
@@ -197,24 +141,10 @@
       "scope": "large_music_taiwan",
       "note": ""
     },
-    "9a0a96166e940492": {
-      "id": "9a0a96166e940492",
-      "sale_date": "2027-02-18",
-      "sale_time": "17:00",
-      "name": "馬思唯 MASIWEI – 樂透人生巡迴演唱會 Live in Taipei",
-      "type": "大型演唱會",
-      "performance_date": "2027-02-17",
-      "city": "台北市",
-      "venue": "Legacy TERA",
-      "source_url": "https://ticketplus.com.tw/activity/2363589fe2ffa8ab89ece3fb0aefc3c9",
-      "discovery": "ticketplus_s3_event_json",
-      "scope": "large_music_taiwan",
-      "note": ""
-    },
     "e5ed1a1e6bd19d55": {
       "id": "e5ed1a1e6bd19d55",
       "sale_date": "2027-02-21",
-      "sale_time": "16:00",
+      "sale_time": "17:00",
       "name": "2027 JUNG HAE IN FAN MEETING ‘Meet Me There’ IN TAIPEI",
       "type": "Fan meeting",
       "performance_date": "2026-12-19 ~ 2027-02-21",
@@ -225,24 +155,10 @@
       "scope": "taipei_only",
       "note": ""
     },
-    "3190c62be02de1fb": {
-      "id": "3190c62be02de1fb",
-      "sale_date": "2027-03-18",
-      "sale_time": "23:59",
-      "name": "HANABIE. ASIA TOUR 2027 – TAIPEI",
-      "type": "大型演唱會",
-      "performance_date": "2027-03-19",
-      "city": "台北市",
-      "venue": "",
-      "source_url": "https://chihan.kktix.cc/events/k8g4re5",
-      "discovery": "kktix_search_index",
-      "scope": "large_music_taiwan",
-      "note": ""
-    },
     "8eef4f402ea031bc": {
       "id": "8eef4f402ea031bc",
       "sale_date": "2027-03-20",
-      "sale_time": "12:00",
+      "sale_time": "17:00",
       "name": "土屋安娜2027世界巡迴演唱會-台北站",
       "type": "大型演唱會",
       "performance_date": "2026-12-19 ~ 2027-03-20",
@@ -270,7 +186,7 @@
     "552e1d07f23052c8": {
       "id": "552e1d07f23052c8",
       "sale_date": "2027-04-06",
-      "sale_time": "18:00",
+      "sale_time": "11:00",
       "name": "藥師少女的獨語《宮廷的試煉》沉浸體驗展",
       "type": "展覽",
       "performance_date": "2026-12-19 ~ 2027-04-06",
@@ -299,31 +215,31 @@
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-18T23:55:22+08:00",
+      "last_success_at": "2026-12-19T23:07:45+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
-      "status": "degraded",
-      "last_success_at": "2026-12-18T23:55:22+08:00",
+      "status": "ok",
+      "last_success_at": "2026-12-19T23:07:45+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-18T23:55:22+08:00",
+      "last_success_at": "2026-12-19T23:07:45+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
-      "status": "failed",
-      "last_success_at": "2026-12-17T23:59:39+08:00",
+      "status": "ok",
+      "last_success_at": "2026-12-19T23:07:45+08:00",
       "primary_method": "ticket website listing",
-      "fallback_used": true,
-      "error": "HTTP 403"
+      "fallback_used": false,
+      "error": ""
     },
     "tixCraft": {
       "status": "failed",
@@ -334,21 +250,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-18T23:55:22+08:00",
+      "last_success_at": "2026-12-19T23:07:45+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-18T23:55:22+08:00",
+      "last_success_at": "2026-12-19T23:07:45+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-18T23:55:22+08:00",
+      "last_success_at": "2026-12-19T23:07:45+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
