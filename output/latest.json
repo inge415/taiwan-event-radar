@@ -1,49 +1,37 @@
 {
-  "generated_at": "2026-12-22T03:22:35+08:00",
+  "generated_at": "2026-12-23T01:08:39+08:00",
   "scan_success": true,
   "coverage_ok": true,
   "new_events": [
     {
-      "id": "c0ab1ae9cae4767b",
-      "sale_date": "2027-01-23",
-      "sale_time": "13:00",
-      "name": "2027 YOO YOUNG JAE FAN MEETING ‘永才出沒地域’ IN TAIPEI",
-      "type": "Fan meeting",
-      "performance_date": "2027-01-23 ~ 2026-12-11",
-      "city": "台北市",
-      "venue": "",
-      "source_url": "https://weekendplanent.kktix.cc/events/b1bcc5fc",
+      "id": "948f206ab30c1182",
+      "sale_date": "2026-12-28",
+      "sale_time": "12:00",
+      "name": "Centimillimental Zepp Asia Tour 2027 in Taipei",
+      "type": "大型演唱會",
+      "performance_date": "2027-08-22 ~ 2026-12-28",
+      "city": "新北市",
+      "venue": "Zepp New Taipei",
+      "source_url": "https://baodaorecords.kktix.cc/events/1e35568a",
       "discovery": "kktix_search_index",
-      "scope": "taipei_only",
+      "scope": "large_music_taiwan",
       "note": ""
     }
   ],
   "new_sale_info": [],
   "changed_events": [
     {
-      "id": "211dc660a275425d",
-      "name": "IU李知恩 高雄演唱會 2027",
-      "source_url": "https://www.tickettw.com/",
+      "id": "a22e423c9b3028bc",
+      "name": "YASUHARU TAKANASHI / FAR EAST GROOVE \"GATE TO THE NEW WORLD\" ~TOUR 2027~ IN TAIPEI",
+      "source_url": "https://baodaorecords.kktix.cc/events/7ba399bd",
       "changes": {
         "sale_date": {
-          "old": "2026-12-27",
-          "new": "2026-12-25"
+          "old": "2027-02-12",
+          "new": "2026-12-22"
         },
-        "performance_date": {
-          "old": "2027-02-20",
-          "new": "2027-02-13"
-        },
-        "city": {
-          "old": "台北市",
-          "new": "高雄市"
-        },
-        "venue": {
-          "old": "台北小巨蛋",
-          "new": "高雄國家體育場"
-        },
-        "name": {
-          "old": "還有 27日 5566 台北演唱會 2026",
-          "new": "IU李知恩 高雄演唱會 2027"
+        "sale_time": {
+          "old": "23:59",
+          "new": "12:00"
         }
       }
     }
@@ -51,28 +39,28 @@
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-22T03:22:35+08:00",
+      "last_success_at": "2026-12-23T01:08:39+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2026-12-22T03:22:35+08:00",
+      "last_success_at": "2026-12-23T01:08:39+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-22T03:22:35+08:00",
+      "last_success_at": "2026-12-23T01:08:39+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
       "status": "ok",
-      "last_success_at": "2026-12-22T03:22:35+08:00",
+      "last_success_at": "2026-12-23T01:08:39+08:00",
       "primary_method": "ticket website listing",
       "fallback_used": false,
       "error": ""
@@ -86,21 +74,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-22T03:22:35+08:00",
+      "last_success_at": "2026-12-23T01:08:39+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-22T03:22:35+08:00",
+      "last_success_at": "2026-12-23T01:08:39+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-22T03:22:35+08:00",
+      "last_success_at": "2026-12-23T01:08:39+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
