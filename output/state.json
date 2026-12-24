@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:49:56+08:00",
+  "generated_at": "2026-12-25T00:48:08+08:00",
   "events": {
     "ac37a250e473a8e5": {
       "id": "ac37a250e473a8e5",
@@ -57,20 +57,6 @@
       "scope": "taipei_only",
       "note": "直接抓取 401 時，以可索引公開資訊補足"
     },
-    "ed0f7f2bf47ac7ac": {
-      "id": "ed0f7f2bf47ac7ac",
-      "sale_date": "2026-12-23",
-      "sale_time": "12:00",
-      "name": "航海王交響音樂會",
-      "type": "古典音樂",
-      "performance_date": "2027-03-17",
-      "city": "台北市",
-      "venue": "",
-      "source_url": "https://ticket.mna.com.tw/UTK0201_?PRODUCT_ID=P1JPX39M",
-      "discovery": "mna_public_listing",
-      "scope": "taipei_only",
-      "note": "MNA public event overview discovery"
-    },
     "211dc660a275425d": {
       "id": "211dc660a275425d",
       "sale_date": "2026-12-25",
@@ -84,6 +70,20 @@
       "discovery": "concert_aggregator_structured",
       "scope": "large_music_taiwan",
       "note": "structured public concert aggregator"
+    },
+    "d289894c05dc4334": {
+      "id": "d289894c05dc4334",
+      "sale_date": "2026-12-26",
+      "sale_time": "15:00",
+      "name": "2027大橋彩香台北粉絲見面會",
+      "type": "Fan meeting",
+      "performance_date": "2027-03-13",
+      "city": "台北市",
+      "venue": "",
+      "source_url": "https://digitalidea.kktix.cc/events/acc8db44",
+      "discovery": "kktix_search_index",
+      "scope": "taipei_only",
+      "note": ""
     },
     "948f206ab30c1182": {
       "id": "948f206ab30c1182",
@@ -201,31 +201,31 @@
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-24T00:49:56+08:00",
+      "last_success_at": "2026-12-25T00:48:08+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2026-12-24T00:49:56+08:00",
+      "last_success_at": "2026-12-25T00:48:08+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-24T00:49:56+08:00",
+      "last_success_at": "2026-12-25T00:48:08+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
-      "status": "ok",
+      "status": "failed",
       "last_success_at": "2026-12-24T00:49:56+08:00",
       "primary_method": "ticket website listing",
-      "fallback_used": false,
-      "error": ""
+      "fallback_used": true,
+      "error": "HTTP 403"
     },
     "tixCraft": {
       "status": "failed",
@@ -236,21 +236,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-24T00:49:56+08:00",
+      "last_success_at": "2026-12-25T00:48:08+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-24T00:49:56+08:00",
+      "last_success_at": "2026-12-25T00:48:08+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-24T00:49:56+08:00",
+      "last_success_at": "2026-12-25T00:48:08+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
