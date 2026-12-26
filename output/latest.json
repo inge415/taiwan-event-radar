@@ -1,35 +1,78 @@
 {
-  "generated_at": "2026-12-26T00:47:43+08:00",
+  "generated_at": "2026-12-26T23:50:49+08:00",
   "scan_success": true,
   "coverage_ok": true,
   "new_events": [],
   "new_sale_info": [],
-  "changed_events": [],
+  "changed_events": [
+    {
+      "id": "8f9ee042c8c1ca2e",
+      "name": "JABBERLOOP \"Back to infinite jazz...\" LIVE in TAIPEI",
+      "source_url": "https://baodaorecords.kktix.cc/events/5dec48ea",
+      "changes": {
+        "sale_date": {
+          "old": "2027-04-17",
+          "new": "2026-12-26"
+        },
+        "sale_time": {
+          "old": "23:59",
+          "new": "14:00"
+        }
+      }
+    },
+    {
+      "id": "211dc660a275425d",
+      "name": "還有 2個月3日 5566 台北演唱會 2026",
+      "source_url": "https://www.tickettw.com/",
+      "changes": {
+        "sale_date": {
+          "old": "2026-12-25",
+          "new": "2026-12-27"
+        },
+        "performance_date": {
+          "old": "2027-02-13",
+          "new": "2027-02-20"
+        },
+        "city": {
+          "old": "高雄市",
+          "new": "台北市"
+        },
+        "venue": {
+          "old": "高雄國家體育場",
+          "new": "台北小巨蛋"
+        },
+        "name": {
+          "old": "IU李知恩 高雄演唱會 2027",
+          "new": "還有 2個月3日 5566 台北演唱會 2026"
+        }
+      }
+    }
+  ],
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2026-12-26T00:47:43+08:00",
+      "last_success_at": "2026-12-26T23:50:49+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2026-12-26T00:47:43+08:00",
+      "last_success_at": "2026-12-26T23:50:49+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2026-12-26T00:47:43+08:00",
+      "last_success_at": "2026-12-26T23:50:49+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
       "status": "ok",
-      "last_success_at": "2026-12-26T00:47:43+08:00",
+      "last_success_at": "2026-12-26T23:50:49+08:00",
       "primary_method": "ticket website listing",
       "fallback_used": false,
       "error": ""
@@ -43,21 +86,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2026-12-26T00:47:43+08:00",
+      "last_success_at": "2026-12-26T23:50:49+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2026-12-26T00:47:43+08:00",
+      "last_success_at": "2026-12-26T23:50:49+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2026-12-26T00:47:43+08:00",
+      "last_success_at": "2026-12-26T23:50:49+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
