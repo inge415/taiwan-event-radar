@@ -1,6 +1,48 @@
 {
-  "generated_at": "2027-01-01T01:28:05+08:00",
+  "generated_at": "2027-01-02T01:39:53+08:00",
   "events": {
+    "48dc75945f36d95f": {
+      "id": "48dc75945f36d95f",
+      "sale_date": "",
+      "sale_time": "",
+      "name": "2027台北設計玩創意文具展/2027台北國際玩具設計展",
+      "type": "展覽",
+      "performance_date": "2027-01-22 ~ 2027-01-25",
+      "city": "台北市",
+      "venue": "世貿一館",
+      "source_url": "https://www.twtc.com.tw/exhibition",
+      "discovery": "twtc_public_schedule",
+      "scope": "taipei_only",
+      "note": "public venue exhibition schedule"
+    },
+    "ca9aacaac9f0d718": {
+      "id": "ca9aacaac9f0d718",
+      "sale_date": "",
+      "sale_time": "",
+      "name": "2027年第十五屆台北國際動漫節",
+      "type": "展覽",
+      "performance_date": "2027-01-28 ~ 2027-02-01",
+      "city": "台北市",
+      "venue": "世貿一館",
+      "source_url": "https://www.twtc.com.tw/exhibition",
+      "discovery": "twtc_public_schedule",
+      "scope": "taipei_only",
+      "note": "public venue exhibition schedule"
+    },
+    "b50c04a72318d223": {
+      "id": "b50c04a72318d223",
+      "sale_date": "",
+      "sale_time": "",
+      "name": "2027第35屆台北國際書展",
+      "type": "展覽",
+      "performance_date": "2027-02-16 ~ 2027-02-21",
+      "city": "台北市",
+      "venue": "世貿一館",
+      "source_url": "https://www.twtc.com.tw/exhibition",
+      "discovery": "twtc_public_schedule",
+      "scope": "taipei_only",
+      "note": "public venue exhibition schedule"
+    },
     "ac37a250e473a8e5": {
       "id": "ac37a250e473a8e5",
       "sale_date": "",
@@ -12,6 +54,20 @@
       "venue": "一樓展場 四樓展場",
       "source_url": "https://www.tainex.com.tw/event",
       "discovery": "tainex_public_schedule",
+      "scope": "taipei_only",
+      "note": "public venue exhibition schedule"
+    },
+    "6a84e04aa31a42f1": {
+      "id": "6a84e04aa31a42f1",
+      "sale_date": "",
+      "sale_time": "",
+      "name": "台北婚紗攝影、結婚體驗日",
+      "type": "展覽",
+      "performance_date": "2027-02-27 ~ 2027-03-01",
+      "city": "台北市",
+      "venue": "世貿一館",
+      "source_url": "https://www.twtc.com.tw/exhibition",
+      "discovery": "twtc_public_schedule",
       "scope": "taipei_only",
       "note": "public venue exhibition schedule"
     },
@@ -99,6 +155,20 @@
       "scope": "taipei_only",
       "note": ""
     },
+    "749b28cb91f31896": {
+      "id": "749b28cb91f31896",
+      "sale_date": "2027-02-21",
+      "sale_time": "",
+      "name": "【一般預售票】浮現祭 EMERGE FEST 2027 冒險同盟鎮 × JCB International Co., Ltd.",
+      "type": "其他藝文活動",
+      "performance_date": "2027-02-20 ~ 2027-02-21",
+      "city": "台北市",
+      "venue": "",
+      "source_url": "https://emergelivehouse2.kktix.cc/events/73954364",
+      "discovery": "kktix_search_index",
+      "scope": "taipei_only",
+      "note": ""
+    },
     "e5ed1a1e6bd19d55": {
       "id": "e5ed1a1e6bd19d55",
       "sale_date": "2027-02-21",
@@ -145,28 +215,28 @@
   "source_health": {
     "OPENTIX": {
       "status": "ok",
-      "last_success_at": "2027-01-01T01:28:05+08:00",
+      "last_success_at": "2027-01-02T01:39:53+08:00",
       "primary_method": "programs/detail API",
       "fallback_used": false,
       "error": ""
     },
     "Ticket Plus": {
       "status": "ok",
-      "last_success_at": "2027-01-01T01:28:05+08:00",
+      "last_success_at": "2027-01-02T01:39:53+08:00",
       "primary_method": "mainEvents/event JSON",
       "fallback_used": false,
       "error": ""
     },
     "KKTIX": {
       "status": "degraded",
-      "last_success_at": "2027-01-01T01:28:05+08:00",
+      "last_success_at": "2027-01-02T01:39:53+08:00",
       "primary_method": "public kktix.cc listing",
       "fallback_used": false,
       "error": ""
     },
     "ibon": {
       "status": "ok",
-      "last_success_at": "2027-01-01T01:28:05+08:00",
+      "last_success_at": "2027-01-02T01:39:53+08:00",
       "primary_method": "ticket website listing",
       "fallback_used": false,
       "error": ""
@@ -180,21 +250,21 @@
     },
     "Public Web/News": {
       "status": "ok",
-      "last_success_at": "2027-01-01T01:28:05+08:00",
+      "last_success_at": "2027-01-02T01:39:53+08:00",
       "primary_method": "Bing RSS search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Performing Arts Web": {
       "status": "ok",
-      "last_success_at": "2027-01-01T01:28:05+08:00",
+      "last_success_at": "2027-01-02T01:39:53+08:00",
       "primary_method": "Bing RSS taxonomy search + public pages",
       "fallback_used": false,
       "error": ""
     },
     "Concert Aggregators": {
       "status": "ok",
-      "last_success_at": "2027-01-01T01:28:05+08:00",
+      "last_success_at": "2027-01-02T01:39:53+08:00",
       "primary_method": "structured public concert aggregators",
       "fallback_used": false,
       "error": ""
